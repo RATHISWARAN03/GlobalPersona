@@ -1,0 +1,143 @@
+:root {
+  --primary: #4f46e5;
+  --bg: #f8fafc;
+  --card-bg: #ffffff;
+  --text-dark: #111827;
+  --text-light: #6b7280;
+  --border: #e5e7eb;
+}
+
+.templates-page {
+  height: 100vh;
+  min-width: 82.3vw;
+  margin-top: -2rem;
+  margin-left: 6.7rem;
+  background: var(--bg);
+  padding: 48px 32px;
+}
+
+.templates-header {
+  margin-bottom: 24px;
+}
+
+.templates-header h1 {
+  font-size: 36px;
+  font-weight: 800;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+}
+
+.templates-header p {
+  font-size: 16px;
+  color: var(--text-light);
+}
+
+.templates-actions {
+  margin-bottom: 32px;
+}
+
+.primary-btn {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.primary-btn:hover {
+  background: #4338ca;
+  transform: translateY(-2px);
+}
+
+.templates-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.template-card {
+  background: var(--card-bg);
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  position: relative;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.template-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 5px;
+  width: 100%;
+  background: var(--primary);
+  border-radius: 18px 18px 0 0;
+}
+
+.template-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 22px 45px rgba(79, 70, 229, 0.18);
+}
+
+.template-card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+}
+
+.template-card p {
+  font-size: 14px;
+  color: var(--text-light);
+  margin-bottom: 16px;
+}
+
+.template-meta {
+  font-size: 13px;
+  color: var(--text-light);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 16px;
+}
+
+.template-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.template-actions button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  border: 1px solid var(--border);
+  background: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.template-actions button:hover {
+  background: #eef2ff;
+  color: var(--primary);
+}
+
+.template-actions .secondary {
+  border-color: var(--primary);
+}
+
+@media (max-width: 900px) {
+  .templates-page {
+    padding: 32px 16px;
+  }
+
+  .templates-header h1 {
+    font-size: 28px;
+  }
+}
